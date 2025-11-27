@@ -1,0 +1,24 @@
+# ==========================================================
+# 🎓 Sem Marks Calculator (Web Version)
+# Developed by: Inas Husayn K
+# Department: CSE (AIML),Rajalakshmi Institute of Technology
+# Year: 2nd Year
+# ==========================================================
+# Required Python Libraries for the Web App
+# Compatible with Streamlit Cloud Deployment
+# ==========================================================
+
+# Core Streamlit library
+streamlit==1.41.1
+
+# Optional but recommended dependencies
+pandas==2.2.3
+numpy==1.26.4
+
+# ----------------------------------------------------------
+# Notes:
+# - Keep this file in the same folder as your main script:
+#     sem_marks_calculator_web.py
+# - Streamlit Cloud will automatically install these packages
+# - Tested on Python 3.10 - 3.13
+# ----------------------------------------------------------
